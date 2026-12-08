@@ -4,6 +4,9 @@ const path = require("node:path");
 const app = express();
 const PORT = 3000;
 
+// Postman collection for Assignment 3
+// https://shalabyelectronics-290850.postman.co/workspace/Mohamed-Tareq-Mohamed-Yahia-Sha~e209bf1d-16eb-4495-80ba-f1ec4960cf36/collection/51718478-5b0cfd0a-77de-4fc5-b3bf-9891fe6874c9?action=share&creator=51718478&active-environment=51718478-7f88bdf6-f63a-4581-97eb-c3aa7f60b3b7
+
 // Healthz Endpoint
 app.get("/", (req, res, next) => {
   res.end('{"isHealthz":"true"}');
